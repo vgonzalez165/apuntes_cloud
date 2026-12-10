@@ -33,13 +33,14 @@ title: COMPUTACIÓN EN LA NUBE (Curso 2026-27)
 | `PR0304` | [Despliegue de servicios en contenedores con Amazon ECS](./ut03/pr0304.md)       | **12/11/2026** | `RA2` |
 | `PR0305` | [Cómputo orientado a eventos con AWS Lambda y Amazon S3](./ut03/pr0305.md)       | **-**          | `RA2` |
 |          |                                                                                  |                |       |
-| **UT03** | **Redes y conectividad en la nube**                                              |                | `RA2` |
+| **UT04** | **Redes y conectividad en la nube**                                              |                | `RA2` |
 | `PR0401` | [Diseño y construcción de una VPC desde cero](./ut04/pr0401.md)                  | **12/12/2026** | `RA2` |
 | `PR0402` | [NAT Gateway y Bastión Host](./ut04/pr0402.md)                                   | **18/12/2026** | `RA2` |
 |          |                                                                                  |                |       |
 |          |                                                                                  |                |       |
-| **UT03** | **Automatización y orquestación en la nube**                                     |                | `RA3` |
+| **UT05** | **Automatización y orquestación en la nube**                                     |                | `RA3` |
+| `PR0501` | [Primer despliegue con Terraform y cloud-init](./ut05/pr0501.md)  |                | `RA3` |
 |          |                                                                                  |                |       |
-| **UT03** | **Orquestación de contenedores con Kubernetes en entornos IaaS**                 |                | `RA4` |
+| **UT06** | **Orquestación de contenedores con Kubernetes en entornos IaaS**                 |                | `RA4` |
 
 
