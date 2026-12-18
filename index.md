@@ -40,9 +40,9 @@ title: COMPUTACIÓN EN LA NUBE (Curso 2026-27)
 |          |                                                                                    |                |       |
 | **UT05** | **Automatización y orquestación en la nube**                                       |                | `RA3` |
 | `PR0501` | [Fundamentos de Terraform y despliegue en Docker](./ut05/pr0501.md)                |                | `RA3` |
-| `PR0501` | [Primer despliegue en AWS Academy con Terraform y `cloud-init`](./ut05/pr0502.md)  |                | `RA3` |
-| `PR0501` | [Organización multifichero, variables, locals y outputs en AWS](./ut05/pr0503.md)  |                | `RA3` |
-| `PR0501` | [Modularización local y despliegue múltiple con for_each en AWS](./ut05/pr0504.md) |                | `RA3` |
+| `PR0502` | [Primer despliegue en AWS Academy con Terraform y `cloud-init`](./ut05/pr0502.md)  |                | `RA3` |
+| `PR0503` | [Organización multifichero, variables, locals y outputs en AWS](./ut05/pr0503.md)  |                | `RA3` |
+| `PR0504` | [Modularización local y despliegue múltiple con for_each en AWS](./ut05/pr0504.md) |                | `RA3` |
 |          |                                                                                    |                |       |
 | **UT06** | **Orquestación de contenedores con Kubernetes en entornos IaaS**                   |                | `RA4` |
 
